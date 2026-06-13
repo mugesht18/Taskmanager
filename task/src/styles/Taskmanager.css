@@ -1,0 +1,66 @@
+.add-task-btn {
+  background-color: blue;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  width: 80px;
+  border: none;
+  cursor: pointer;
+}
+
+.add-input {
+  padding: 10px;
+  border-radius: 10px;
+  margin: 5px;
+  height: 20px;
+  width: 50%;
+}
+
+/* Task List */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+/* Individual Task */
+.task-item {
+  background: #ffffff;
+  color: #333;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border-left: 5px solid #2563eb;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  font-size: 16px;
+  font-weight: 500;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Only strike the task text */
+.completed .text {
+  text-decoration: line-through;
+  color: #777;
+}
+
+/* Task text */
+.text {
+  cursor: pointer;
+  flex: 1;
+}
+
+/* Delete button */
+.delete {
+  background-color: red;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.delete:hover {
+  opacity: 0.8;
+}
